@@ -98,6 +98,8 @@ c7fd251b3cf6800569f1 2026-05-18 複数の Git リポジトリの状態を一括�
 b444ad45768be766df56 2026-01-07 Windows で音を鳴らすコマンド集 (Claude Code 完了通知音向け)
 """
 "文献メモ" = """
+311c7c0d971e6bf6a102 2026-11-29 【文献メモ】正規化層を移動・追加して Transformer を安定化する ― Pre-LN, Sandwich-LN, Peri-LN
+52d8fcdf8e71a49d023e 2026-11-24 【文献メモ】残差接続部に重みを追加して Transformer を安定化する ― ReZero, Admin, DeepNet
 93d4077b7c84e26f46fb 2026-11-13 Transformer の学習を安定化する試みの分類 (どんな動機で / 何を改修したか)
 48b302211800bb458a1b 2026-10-26 【文献メモ】A Fix for Softmax and Cross-Entropy: softmax の分母の情報落ちと、ソフトラベルの交差エントロピーの勾配の丸め誤差のずれの修正 (arXiv 2026)
 d60a57489a60a52cb6e1 2026-10-12 【文献メモ】Peri-LN: 各サブ層の入力でも出力でも正規化して学習が進んでも安定させる (ICML 2025)
@@ -112,6 +114,8 @@ ce52870116dd6f019cef 2026-10-08 【文献メモ】DeepNet: 残差接続を定数
 f6879212f1c1cd9dba56 2026-06-20 【文献メモ】Coupled Adam によるよりよい埋め込み (ACL 2025)
 """
 "すべての記事" = """
+311c7c0d971e6bf6a102 2026-11-29 【文献メモ】正規化層を移動・追加して Transformer を安定化する ― Pre-LN, Sandwich-LN, Peri-LN
+52d8fcdf8e71a49d023e 2026-11-24 【文献メモ】残差接続部に重みを追加して Transformer を安定化する ― ReZero, Admin, DeepNet
 8fab853b0d358c3f9899 2026-11-18 リモートリポジトリを経由せずにコミットを運搬する方法 (git bundle)
 93d4077b7c84e26f46fb 2026-11-13 Transformer の学習を安定化する試みの分類 (どんな動機で / 何を改修したか)
 3d1c7e8c35b405630838 2026-11-13 Obsidian で特定フォルダ以下のノートにだけCSSを適用する方法 (Auto Class プラグイン)
