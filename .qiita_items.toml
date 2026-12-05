@@ -98,6 +98,11 @@ c7fd251b3cf6800569f1 2026-05-18 複数の Git リポジトリの状態を一括�
 b444ad45768be766df56 2026-01-07 Windows で音を鳴らすコマンド集 (Claude Code 完了通知音向け)
 """
 "文献メモ" = """
+c09eb9801cc1f21b16c0 2026-12-06 【文献メモ】mHC: Hyper-Connections で重み付き残差接続する行列を二重確率行列に制約する (ICML 2026)
+f21e72f50b438176e113 2026-12-05 【文献メモ】Hyper-Connections: 各トークン埋め込みを n 本に複製して残差接続する (ICLR 2025)
+bd33e2e039b37a36c92b 2026-12-04 【文献メモ】SVFormer: 全層で第 1 層の V を共有して KV キャッシュを半減する (ACL 2025)
+5a75f73fd69cd0282ef6 2026-12-03 【文献メモ】ResFormer: 第 1 層の V を以降の層の V に残差接続する (ACL 2025)
+d6e026e8af9aa62453e5 2026-12-01 【文献メモ】RealFormer: アテンションスコアも残差接続する (Findings of ACL 2021)
 311c7c0d971e6bf6a102 2026-11-29 【文献メモ】正規化層を移動・追加して Transformer を安定化する ― Pre-LN, Sandwich-LN, Peri-LN
 52d8fcdf8e71a49d023e 2026-11-24 【文献メモ】残差接続部に重みを追加して Transformer を安定化する ― ReZero, Admin, DeepNet
 93d4077b7c84e26f46fb 2026-11-13 Transformer の学習を安定化する試みの分類 (どんな動機で / 何を改修したか)
@@ -114,6 +119,12 @@ ce52870116dd6f019cef 2026-10-08 【文献メモ】DeepNet: 残差接続を定数
 f6879212f1c1cd9dba56 2026-06-20 【文献メモ】Coupled Adam によるよりよい埋め込み (ACL 2025)
 """
 "すべての記事" = """
+c09eb9801cc1f21b16c0 2026-12-06 【文献メモ】mHC: Hyper-Connections で重み付き残差接続する行列を二重確率行列に制約する (ICML 2026)
+f21e72f50b438176e113 2026-12-05 【文献メモ】Hyper-Connections: 各トークン埋め込みを n 本に複製して残差接続する (ICLR 2025)
+bd33e2e039b37a36c92b 2026-12-04 【文献メモ】SVFormer: 全層で第 1 層の V を共有して KV キャッシュを半減する (ACL 2025)
+5a75f73fd69cd0282ef6 2026-12-03 【文献メモ】ResFormer: 第 1 層の V を以降の層の V に残差接続する (ACL 2025)
+2b695ae7e0b460cc28d1 2026-12-02 マルコフカーネルの定義
+d6e026e8af9aa62453e5 2026-12-01 【文献メモ】RealFormer: アテンションスコアも残差接続する (Findings of ACL 2021)
 311c7c0d971e6bf6a102 2026-11-29 【文献メモ】正規化層を移動・追加して Transformer を安定化する ― Pre-LN, Sandwich-LN, Peri-LN
 52d8fcdf8e71a49d023e 2026-11-24 【文献メモ】残差接続部に重みを追加して Transformer を安定化する ― ReZero, Admin, DeepNet
 8fab853b0d358c3f9899 2026-11-18 リモートリポジトリを経由せずにコミットを運搬する方法 (git bundle)
