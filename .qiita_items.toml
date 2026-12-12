@@ -98,6 +98,12 @@ c7fd251b3cf6800569f1 2026-05-18 複数の Git リポジトリの状態を一括�
 b444ad45768be766df56 2026-01-07 Windows で音を鳴らすコマンド集 (Claude Code 完了通知音向け)
 """
 "文献メモ" = """
+23c2bff6071ea4ceae73 2026-12-13 【文献メモ】SiameseNorm: Post-LN 型と Pre-LN 型の 2 本の流れで性能と安定性を両立する (ICML 2026)
+08a6f4593ca2af6d43e1 2026-12-12 【文献メモ】SpanNorm: FFN 後に FFN 前からでなく MHA 前から残差接続して性能と安定性を両立する (ICML 2026)
+0efbd7816e90ca64025c 2026-12-11 【文献メモ】LayerNorm Scaling: Pre-LN の正規化層の出力を何層目かの平方根で割って出力側の層を学習に寄与させる (NeurIPS 2025)
+d59d25dfaaf4faeb4364 2026-12-10 【文献メモ】Mix-LN: 入力側の層を Post-LN、出力側の層を Pre-LN にして全ての層を学習に寄与させる (ICLR 2025)
+af787096c640754a3481 2026-12-09 【文献メモ】sHC: Hyper-Connections で重み付き残差接続する行列をスペクトルノルムが 1 の球面に制約する (NeurIPS 2026)
+862b683a7e59d7d9e444 2026-12-08 【文献メモ】DenseFormer: 各ブロックの後にそれまでの全ブロックの出力の重み付き平均をとる (NeurIPS 2024)
 c09eb9801cc1f21b16c0 2026-12-06 【文献メモ】mHC: Hyper-Connections で重み付き残差接続する行列を二重確率行列に制約する (ICML 2026)
 f21e72f50b438176e113 2026-12-05 【文献メモ】Hyper-Connections: 各トークン埋め込みを n 本に複製して残差接続する (ICLR 2025)
 bd33e2e039b37a36c92b 2026-12-04 【文献メモ】SVFormer: 全層で第 1 層の V を共有して KV キャッシュを半減する (ACL 2025)
@@ -119,6 +125,13 @@ ce52870116dd6f019cef 2026-10-08 【文献メモ】DeepNet: 残差接続を定数
 f6879212f1c1cd9dba56 2026-06-20 【文献メモ】Coupled Adam によるよりよい埋め込み (ACL 2025)
 """
 "すべての記事" = """
+23c2bff6071ea4ceae73 2026-12-13 【文献メモ】SiameseNorm: Post-LN 型と Pre-LN 型の 2 本の流れで性能と安定性を両立する (ICML 2026)
+08a6f4593ca2af6d43e1 2026-12-12 【文献メモ】SpanNorm: FFN 後に FFN 前からでなく MHA 前から残差接続して性能と安定性を両立する (ICML 2026)
+0efbd7816e90ca64025c 2026-12-11 【文献メモ】LayerNorm Scaling: Pre-LN の正規化層の出力を何層目かの平方根で割って出力側の層を学習に寄与させる (NeurIPS 2025)
+d59d25dfaaf4faeb4364 2026-12-10 【文献メモ】Mix-LN: 入力側の層を Post-LN、出力側の層を Pre-LN にして全ての層を学習に寄与させる (ICLR 2025)
+af787096c640754a3481 2026-12-09 【文献メモ】sHC: Hyper-Connections で重み付き残差接続する行列をスペクトルノルムが 1 の球面に制約する (NeurIPS 2026)
+862b683a7e59d7d9e444 2026-12-08 【文献メモ】DenseFormer: 各ブロックの後にそれまでの全ブロックの出力の重み付き平均をとる (NeurIPS 2024)
+bd0d7efa597441cbf19b 2026-12-07 mHC で行列を二重確率行列に近づける処理のトイコード
 c09eb9801cc1f21b16c0 2026-12-06 【文献メモ】mHC: Hyper-Connections で重み付き残差接続する行列を二重確率行列に制約する (ICML 2026)
 f21e72f50b438176e113 2026-12-05 【文献メモ】Hyper-Connections: 各トークン埋め込みを n 本に複製して残差接続する (ICLR 2025)
 bd33e2e039b37a36c92b 2026-12-04 【文献メモ】SVFormer: 全層で第 1 層の V を共有して KV キャッシュを半減する (ACL 2025)
